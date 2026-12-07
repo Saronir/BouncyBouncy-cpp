@@ -1,0 +1,35 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "BouncyBouncy: Interactive",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${command:cmake.launchTargetPath}",
+            "args": [
+                "--dashboard",
+                "--show"
+            ],
+            "cwd": "${workspaceFolder}",
+            "MIMode": "gdb",
+            "stopAtEntry": false,
+            "externalConsole": false
+        },
+        {
+            "name": "BouncyBouncy: Export Animation",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${command:cmake.launchTargetPath}",
+            "args": [
+                "--dashboard",
+                "--save", "output/ball.mp4",
+                "--save", "output/ball.gif",
+                "--data", "output/ball.dat"
+            ],
+            "cwd": "${workspaceFolder}",
+            "MIMode": "gdb",
+            "stopAtEntry": false,
+            "externalConsole": false
+        }
+    ]
+}

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Simulation>
+    <!-- SI units; defaults reproduce the supplied C# Program.cs. -->
+    <Physics>
+        <TimeStep>0.001</TimeStep>
+        <Duration>30.0</Duration>
+        <InitialTime>0.0</InitialTime>
+        <Gravity x="0" y="-9.81" z="0"/>
+    </Physics>
+    <Ball>
+        <Mass>0.5</Mass>
+        <Radius>0.15</Radius>
+        <Restitution>0.85</Restitution>
+        <RestSpeed>0.05</RestSpeed>
+        <Position x="0" y="0" z="0"/>
+        <Velocity x="85" y="45" z="15"/>
+    </Ball>
+    <Boundaries>
+        <X min="-10" max="10"/>
+        <Y min="-10" max="10"/>
+        <Z min="-10" max="10"/>
+    </Boundaries>
+    <Rendering>
+        <Mode>Dashboard</Mode>
+        <Width>1280</Width>
+        <Height>720</Height>
+        <FPS>60</FPS>
+        <Speed>1.0</Speed>
+        <TrailSeconds>2.0</TrailSeconds>
+        <Yaw>35</Yaw>
+        <Pitch>25</Pitch>
+        <Loop>false</Loop>
+        <Show>false</Show>
+    </Rendering>
+    <Output>
+        <SaveTrajectory>true</SaveTrajectory>
+        <TrajectoryFile>ball.dat</TrajectoryFile>
+        <!-- Add one or more <Video>ball.mp4</Video> entries to export automatically. -->
+    </Output>
+</Simulation>
